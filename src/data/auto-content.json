@@ -1,9 +1,36 @@
 {
-  "syncedAt": "2026-12-04T14:37:19.911Z",
+  "syncedAt": "2026-12-05T15:27:28.201Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "RecallLedger",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/RecallLedger",
+      "stars": 0,
+      "updatedAt": "2026-12-05T14:23:49Z",
+      "source": "github"
+    },
+    {
+      "title": "Summarize Pdfs",
+      "description": [
+        "Exam-guided RAG pipeline for textbook study at scale.",
+        "Uses exam papers as ground truth to retrieve and synthesize study material from indexed textbooks (OpenStax)."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/summarize_pdfs",
+      "stars": 1,
+      "updatedAt": "2026-12-04T16:47:44Z",
+      "source": "github"
+    },
     {
       "title": "Ctg Escalate",
       "description": [
@@ -283,17 +310,16 @@
       "source": "github"
     },
     {
-      "title": "Summarize Pdfs",
+      "title": "Automations",
       "description": [
-        "Exam-guided RAG pipeline for textbook study at scale.",
-        "Uses exam papers as ground truth to retrieve and synthesize study material from indexed textbooks (OpenStax)."
+        "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
       ],
       "tags": [
         "Python"
       ],
-      "url": "https://github.com/Sumit884-byte/summarize_pdfs",
+      "url": "https://github.com/Sumit884-byte/automations",
       "stars": 0,
-      "updatedAt": "2026-07-23T11:22:28Z",
+      "updatedAt": "2026-07-15T08:33:48Z",
       "source": "github"
     },
     {
@@ -305,19 +331,6 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/stock_analyzer",
-      "stars": 0,
-      "updatedAt": "2026-07-15T08:33:48Z",
-      "source": "github"
-    },
-    {
-      "title": "Automations",
-      "description": [
-        "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
-      ],
-      "tags": [
-        "Python"
-      ],
-      "url": "https://github.com/Sumit884-byte/automations",
       "stars": 0,
       "updatedAt": "2026-07-15T08:33:48Z",
       "source": "github"
