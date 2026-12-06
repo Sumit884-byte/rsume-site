@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T15:27:28.201Z",
+  "syncedAt": "2026-12-06T15:29:36.507Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
@@ -7,14 +7,16 @@
     {
       "title": "RecallLedger",
       "description": [
-        "Open-source project hosted on GitHub."
+        "Governed agent memory in one local Relate file: scope fence, supersession, trust fence and cascade forget, with verifiable receipts."
       ],
       "tags": [
-        "Python"
+        "Jupyter Notebook",
+        "relate",
+        "relate-neo4j-hackathon"
       ],
       "url": "https://github.com/Sumit884-byte/RecallLedger",
       "stars": 0,
-      "updatedAt": "2026-12-05T14:23:49Z",
+      "updatedAt": "2026-12-05T20:06:11Z",
       "source": "github"
     },
     {
