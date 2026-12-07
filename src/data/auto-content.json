@@ -1,9 +1,35 @@
 {
-  "syncedAt": "2026-12-06T15:29:36.507Z",
+  "syncedAt": "2026-12-07T18:58:01.789Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Jadoo Studio",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/jadoo_studio",
+      "stars": 0,
+      "updatedAt": "2026-12-07T06:51:08Z",
+      "source": "github"
+    },
+    {
+      "title": "SafeMap",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/SafeMap",
+      "stars": 0,
+      "updatedAt": "2026-12-06T23:03:14Z",
+      "source": "github"
+    },
     {
       "title": "RecallLedger",
       "description": [
