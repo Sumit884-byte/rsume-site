@@ -1,9 +1,22 @@
 {
-  "syncedAt": "2026-12-08T18:00:16.923Z",
+  "syncedAt": "2026-12-09T20:29:26.620Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "BumpTrue",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/BumpTrue",
+      "stars": 0,
+      "updatedAt": "2026-12-09T17:49:59Z",
+      "source": "github"
+    },
     {
       "title": "Rangoli",
       "description": [
