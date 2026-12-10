@@ -1,9 +1,36 @@
 {
-  "syncedAt": "2026-12-09T20:29:26.620Z",
+  "syncedAt": "2026-12-10T22:18:58.144Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "PromptPrune",
+      "description": [
+        "A carbon- and water-aware LLM gateway: cache, cascade, carbon-aware deferral and an impact ledger.",
+        "Built for Green Shift Hacks."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/PromptPrune",
+      "stars": 0,
+      "updatedAt": "2026-12-10T19:17:32Z",
+      "source": "github"
+    },
+    {
+      "title": "Limbo",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/Limbo",
+      "stars": 0,
+      "updatedAt": "2026-12-10T16:18:03Z",
+      "source": "github"
+    },
     {
       "title": "BumpTrue",
       "description": [
