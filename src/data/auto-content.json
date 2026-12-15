@@ -1,9 +1,36 @@
 {
-  "syncedAt": "2026-12-13T21:13:35.303Z",
+  "syncedAt": "2026-12-15T01:16:45.880Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Memora",
+      "description": [
+        "Offline-first adaptive learning engine for any subject: confidence-aware practice, misconception fixes, delayed recall, transfer.",
+        "No accounts, no cloud."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/memora",
+      "stars": 0,
+      "updatedAt": "2026-12-14T21:38:19Z",
+      "source": "github"
+    },
+    {
+      "title": "Blind Santa Gift Court",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/blind-santa-gift-court",
+      "stars": 0,
+      "updatedAt": "2026-12-13T22:33:50Z",
+      "source": "github"
+    },
     {
       "title": "QPulse",
       "description": [
