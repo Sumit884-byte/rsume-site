@@ -1,9 +1,53 @@
 {
-  "syncedAt": "2026-12-15T01:16:45.880Z",
+  "syncedAt": "2026-12-16T02:09:03.333Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "SoundBrush",
+      "description": [
+        "Draw and paint with sound, vibration and speech: a drawing app for blind and low-vision artists that runs entirely on your device, AI included."
+      ],
+      "tags": [
+        "TypeScript",
+        "a11y",
+        "accessibility",
+        "blind",
+        "drawing",
+        "hackathon"
+      ],
+      "url": "https://github.com/Sumit884-byte/SoundBrush",
+      "stars": 0,
+      "updatedAt": "2026-12-16T01:12:43Z",
+      "source": "github"
+    },
+    {
+      "title": "Git Search",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/git_search",
+      "stars": 0,
+      "updatedAt": "2026-12-16T00:11:06Z",
+      "source": "github"
+    },
+    {
+      "title": "Gitube",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/gitube",
+      "stars": 0,
+      "updatedAt": "2026-12-16T00:09:55Z",
+      "source": "github"
+    },
     {
       "title": "Memora",
       "description": [
@@ -457,19 +501,6 @@
       "source": "github"
     },
     {
-      "title": "Automations",
-      "description": [
-        "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
-      ],
-      "tags": [
-        "Python"
-      ],
-      "url": "https://github.com/Sumit884-byte/automations",
-      "stars": 0,
-      "updatedAt": "2026-07-15T08:33:48Z",
-      "source": "github"
-    },
-    {
       "title": "Stock Analyzer",
       "description": [
         "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
@@ -478,6 +509,19 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/stock_analyzer",
+      "stars": 0,
+      "updatedAt": "2026-07-15T08:33:48Z",
+      "source": "github"
+    },
+    {
+      "title": "Automations",
+      "description": [
+        "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/automations",
       "stars": 0,
       "updatedAt": "2026-07-15T08:33:48Z",
       "source": "github"
