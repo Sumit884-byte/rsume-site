@@ -1,9 +1,35 @@
 {
-  "syncedAt": "2026-12-16T16:58:47.320Z",
+  "syncedAt": "2026-12-17T12:45:54.760Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Hireability Platform",
+      "description": [
+        "Am I hireable right now, or is the market just loud? Resume score vs live job demand and layoff supply (Bright Data)."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/hireability-platform",
+      "stars": 0,
+      "updatedAt": "2026-12-17T06:59:03Z",
+      "source": "github"
+    },
+    {
+      "title": "RepoRadar",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/RepoRadar",
+      "stars": 0,
+      "updatedAt": "2026-12-16T20:17:08Z",
+      "source": "github"
+    },
     {
       "title": "SoundBrush",
       "description": [
@@ -20,19 +46,6 @@
       "url": "https://github.com/Sumit884-byte/SoundBrush",
       "stars": 0,
       "updatedAt": "2026-12-16T01:12:43Z",
-      "source": "github"
-    },
-    {
-      "title": "Git Search",
-      "description": [
-        "Open-source project hosted on GitHub."
-      ],
-      "tags": [
-        "JavaScript"
-      ],
-      "url": "https://github.com/Sumit884-byte/git_search",
-      "stars": 0,
-      "updatedAt": "2026-12-16T00:11:06Z",
       "source": "github"
     },
     {
