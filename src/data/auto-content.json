@@ -1,9 +1,38 @@
 {
-  "syncedAt": "2026-12-19T11:47:33.735Z",
+  "syncedAt": "2026-12-20T11:54:30.341Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "SlopDesk",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [],
+      "url": "https://github.com/Sumit884-byte/SlopDesk",
+      "stars": 0,
+      "updatedAt": "2026-12-20T09:12:05Z",
+      "source": "github"
+    },
+    {
+      "title": "SoundBrush",
+      "description": [
+        "Draw and paint with sound, vibration and speech: a drawing app for blind and low-vision artists that runs entirely on your device, AI included."
+      ],
+      "tags": [
+        "TypeScript",
+        "a11y",
+        "accessibility",
+        "blind",
+        "drawing",
+        "hackathon"
+      ],
+      "url": "https://github.com/Sumit884-byte/SoundBrush",
+      "stars": 1,
+      "updatedAt": "2026-12-20T03:35:46Z",
+      "source": "github"
+    },
     {
       "title": "Hireability Platform",
       "description": [
@@ -28,24 +57,6 @@
       "url": "https://github.com/Sumit884-byte/RepoRadar",
       "stars": 0,
       "updatedAt": "2026-12-16T20:17:08Z",
-      "source": "github"
-    },
-    {
-      "title": "SoundBrush",
-      "description": [
-        "Draw and paint with sound, vibration and speech: a drawing app for blind and low-vision artists that runs entirely on your device, AI included."
-      ],
-      "tags": [
-        "TypeScript",
-        "a11y",
-        "accessibility",
-        "blind",
-        "drawing",
-        "hackathon"
-      ],
-      "url": "https://github.com/Sumit884-byte/SoundBrush",
-      "stars": 0,
-      "updatedAt": "2026-12-16T01:12:43Z",
       "source": "github"
     },
     {
@@ -514,19 +525,6 @@
       "source": "github"
     },
     {
-      "title": "Stock Analyzer",
-      "description": [
-        "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
-      ],
-      "tags": [
-        "Python"
-      ],
-      "url": "https://github.com/Sumit884-byte/stock_analyzer",
-      "stars": 0,
-      "updatedAt": "2026-07-15T08:33:48Z",
-      "source": "github"
-    },
-    {
       "title": "Automations",
       "description": [
         "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
@@ -535,6 +533,19 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/automations",
+      "stars": 0,
+      "updatedAt": "2026-07-15T08:33:48Z",
+      "source": "github"
+    },
+    {
+      "title": "Stock Analyzer",
+      "description": [
+        "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/stock_analyzer",
       "stars": 0,
       "updatedAt": "2026-07-15T08:33:48Z",
       "source": "github"
