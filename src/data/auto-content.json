@@ -1,9 +1,55 @@
 {
-  "syncedAt": "2026-12-21T14:49:37.081Z",
+  "syncedAt": "2026-12-22T13:48:14.994Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Spotpulse",
+      "description": [
+        "Demand heatmap and spot advisor for food trucks (Next.js, Leaflet, Tailwind)."
+      ],
+      "tags": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/spotpulse",
+      "stars": 0,
+      "updatedAt": "2026-12-22T09:12:40Z",
+      "source": "github"
+    },
+    {
+      "title": "Agent Canary",
+      "description": [
+        "Regression tests for Rovo agents, checked against real Jira state.",
+        "Forge app for Codegeist 2026."
+      ],
+      "tags": [
+        "JavaScript",
+        "atlassian",
+        "codegeist",
+        "forge",
+        "jira",
+        "rovo"
+      ],
+      "url": "https://github.com/Sumit884-byte/agent-canary",
+      "stars": 0,
+      "updatedAt": "2026-12-22T01:39:59Z",
+      "source": "github"
+    },
+    {
+      "title": "Flashpay",
+      "description": [
+        "One tap pays the bus.",
+        "Offline-first proximity fares for conductors, drivers and commuters — built for every city (UPI, Pix, SEPA Instant, Faster Payments, M-Pesa)."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/flashpay",
+      "stars": 0,
+      "updatedAt": "2026-12-21T19:32:20Z",
+      "source": "github"
+    },
     {
       "title": "Garam Godi",
       "description": [
@@ -533,19 +579,6 @@
       "source": "github"
     },
     {
-      "title": "Stock Analyzer",
-      "description": [
-        "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
-      ],
-      "tags": [
-        "Python"
-      ],
-      "url": "https://github.com/Sumit884-byte/stock_analyzer",
-      "stars": 0,
-      "updatedAt": "2026-07-15T08:33:48Z",
-      "source": "github"
-    },
-    {
       "title": "Automations",
       "description": [
         "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
@@ -554,6 +587,19 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/automations",
+      "stars": 0,
+      "updatedAt": "2026-07-15T08:33:48Z",
+      "source": "github"
+    },
+    {
+      "title": "Stock Analyzer",
+      "description": [
+        "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/stock_analyzer",
       "stars": 0,
       "updatedAt": "2026-07-15T08:33:48Z",
       "source": "github"
