@@ -1,9 +1,54 @@
 {
-  "syncedAt": "2026-12-22T13:48:14.994Z",
+  "syncedAt": "2026-12-23T13:29:53.245Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Trishul",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/Trishul",
+      "stars": 0,
+      "updatedAt": "2026-12-23T12:58:00Z",
+      "source": "github"
+    },
+    {
+      "title": "Echopulse",
+      "description": [
+        "Inclusive, 100% in-browser singing and pitch trainer: one YIN pitch engine, three feedback modalities (ear, eye and touch, both).",
+        "MIT."
+      ],
+      "tags": [
+        "TypeScript",
+        "a11y",
+        "accessibility",
+        "pitch-detection",
+        "react",
+        "singing"
+      ],
+      "url": "https://github.com/Sumit884-byte/echopulse",
+      "stars": 0,
+      "updatedAt": "2026-12-22T21:22:56Z",
+      "source": "github"
+    },
+    {
+      "title": "Ctg Escalate",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/ctg_escalate",
+      "stars": 2,
+      "updatedAt": "2026-12-22T20:19:41Z",
+      "source": "github"
+    },
     {
       "title": "Spotpulse",
       "description": [
@@ -301,19 +346,6 @@
       "source": "github"
     },
     {
-      "title": "Ctg Escalate",
-      "description": [
-        "Open-source project hosted on GitHub."
-      ],
-      "tags": [
-        "Python"
-      ],
-      "url": "https://github.com/Sumit884-byte/ctg_escalate",
-      "stars": 1,
-      "updatedAt": "2026-12-03T11:20:45Z",
-      "source": "github"
-    },
-    {
       "title": "Shadow Akhara",
       "description": [
         "Open-source project hosted on GitHub."
@@ -579,19 +611,6 @@
       "source": "github"
     },
     {
-      "title": "Automations",
-      "description": [
-        "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
-      ],
-      "tags": [
-        "Python"
-      ],
-      "url": "https://github.com/Sumit884-byte/automations",
-      "stars": 0,
-      "updatedAt": "2026-07-15T08:33:48Z",
-      "source": "github"
-    },
-    {
       "title": "Stock Analyzer",
       "description": [
         "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
@@ -600,6 +619,19 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/stock_analyzer",
+      "stars": 0,
+      "updatedAt": "2026-07-15T08:33:48Z",
+      "source": "github"
+    },
+    {
+      "title": "Automations",
+      "description": [
+        "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/automations",
       "stars": 0,
       "updatedAt": "2026-07-15T08:33:48Z",
       "source": "github"
