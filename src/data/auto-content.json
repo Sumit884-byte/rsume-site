@@ -1,9 +1,49 @@
 {
-  "syncedAt": "2026-12-23T13:29:53.245Z",
+  "syncedAt": "2026-12-24T13:37:46.935Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Vibebuddy",
+      "description": [
+        "A local, always-listening voice assistant for macOS.",
+        "Name it whatever you like."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/vibebuddy",
+      "stars": 0,
+      "updatedAt": "2026-12-23T20:31:18Z",
+      "source": "github"
+    },
+    {
+      "title": "SlopDesk",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/SlopDesk",
+      "stars": 0,
+      "updatedAt": "2026-12-23T17:40:57Z",
+      "source": "github"
+    },
+    {
+      "title": "Calc Kit",
+      "description": [
+        "Sample project the Slop Desk night shift triages (fork under test)."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/calc-kit",
+      "stars": 0,
+      "updatedAt": "2026-12-23T16:12:46Z",
+      "source": "github"
+    },
     {
       "title": "Trishul",
       "description": [
