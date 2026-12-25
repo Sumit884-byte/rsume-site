@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T13:37:46.935Z",
+  "syncedAt": "2026-12-25T13:28:27.517Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
@@ -7,15 +7,20 @@
     {
       "title": "Vibebuddy",
       "description": [
-        "A local, always-listening voice assistant for macOS.",
+        "A local, always-listening voice assistant for macOS, Windows and Linux.",
         "Name it whatever you like."
       ],
       "tags": [
-        "Python"
+        "Python",
+        "linux",
+        "local-ai",
+        "macos",
+        "voice-assistant",
+        "windows"
       ],
       "url": "https://github.com/Sumit884-byte/vibebuddy",
       "stars": 0,
-      "updatedAt": "2026-12-23T20:31:18Z",
+      "updatedAt": "2026-12-25T10:05:38Z",
       "source": "github"
     },
     {
