@@ -1,9 +1,47 @@
 {
-  "syncedAt": "2026-12-26T12:46:36.961Z",
+  "syncedAt": "2026-12-27T12:57:52.278Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Jadoo Studio",
+      "description": [
+        "Replace the phone in a video with another device.",
+        "Runs on your own computer, with an optional Nebius look assistant."
+      ],
+      "tags": [
+        "JavaScript",
+        "computer-vision",
+        "hackathon",
+        "nebius",
+        "video-editing"
+      ],
+      "url": "https://github.com/Sumit884-byte/jadoo_studio",
+      "stars": 0,
+      "updatedAt": "2026-12-26T17:54:10Z",
+      "source": "github"
+    },
+    {
+      "title": "Mirror World Robots",
+      "description": [
+        "Build a robot, then drop it into any real place on a mirrored, empty Earth.",
+        "Three.js, Rapier, MuJoCo, OpenStreetMap.",
+        "No install."
+      ],
+      "tags": [
+        "JavaScript",
+        "game",
+        "mujoco",
+        "openstreetmap",
+        "physics",
+        "robotics"
+      ],
+      "url": "https://github.com/Sumit884-byte/mirror-world-robots",
+      "stars": 0,
+      "updatedAt": "2026-12-26T17:52:04Z",
+      "source": "github"
+    },
     {
       "title": "Vibebuddy",
       "description": [
@@ -333,19 +371,6 @@
       "url": "https://github.com/Sumit884-byte/Rangoli",
       "stars": 0,
       "updatedAt": "2026-12-07T20:40:40Z",
-      "source": "github"
-    },
-    {
-      "title": "Jadoo Studio",
-      "description": [
-        "Open-source project hosted on GitHub."
-      ],
-      "tags": [
-        "JavaScript"
-      ],
-      "url": "https://github.com/Sumit884-byte/jadoo_studio",
-      "stars": 0,
-      "updatedAt": "2026-12-07T06:51:08Z",
       "source": "github"
     },
     {
