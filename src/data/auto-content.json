@@ -1,9 +1,37 @@
 {
-  "syncedAt": "2026-12-27T12:57:52.278Z",
+  "syncedAt": "2026-12-28T16:07:55.354Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Cutover",
+      "description": [
+        "Finds quantum-breakable cryptography in a codebase, plans the best upgrades for a budget, and blocks AI-made changes that fail outside checks."
+      ],
+      "tags": [
+        "HTML",
+        "cbom",
+        "cryptography",
+        "graph-algorithms",
+        "post-quantum-cryptography"
+      ],
+      "url": "https://github.com/Sumit884-byte/cutover",
+      "stars": 0,
+      "updatedAt": "2026-12-28T15:35:55Z",
+      "source": "github"
+    },
+    {
+      "title": "Re Entry",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [],
+      "url": "https://github.com/Sumit884-byte/Re-entry",
+      "stars": 0,
+      "updatedAt": "2026-12-27T20:34:59Z",
+      "source": "github"
+    },
     {
       "title": "Jadoo Studio",
       "description": [
