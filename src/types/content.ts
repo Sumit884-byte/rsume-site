@@ -2,6 +2,7 @@ export interface GitHubProject {
   title: string
   description: string[]
   tags: string[]
+  languages?: string[]
   url: string
   stars: number
   updatedAt: string

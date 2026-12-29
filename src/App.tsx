@@ -1,22 +1,20 @@
 import { useMemo, type ReactNode } from "react"
-import { Bot, Brain, Code2, ExternalLink, Github, Linkedin, Mail, Zap } from "lucide-react"
+import { ExternalLink, Github, Linkedin, Mail, Zap } from "lucide-react"
 import { motion } from "framer-motion"
 import autoContent from "./data/auto-content.json"
 import { ARKA_REPO, arkaLinks } from "./config/arka"
 import type { AutoContent, GitHubProject } from "./types/content"
 import FloatingCodeBrackets from "./components/FloatingCodeBrackets"
 import AnimatedHeroTitle from "./components/AnimatedHeroTitle"
+import LaunchRocket from "./components/LaunchRocket"
+import ProjectsSection from "./components/ProjectsSection"
+import { art, getCover, getFallbackIcon } from "./config/art"
 import "./App.css"
 
-const PROJECT_UI_GRADIENTS = [
-  "linear-gradient(160deg, #ff9a3c 0%, #ffd93d 40%, #89c2f0 100%)",
-  "linear-gradient(160deg, #ff6b6b 0%, #ffd6e0 50%, #6bcb77 100%)",
-]
-
 const featuredSkills = [
-  { label: "AI & Data", icon: Brain, gradient: "from-[#ffd6a5] to-[#ffb347]" },
-  { label: "Full Stack", icon: Code2, gradient: "from-[#bde0fe] to-[#89c2f0]" },
-  { label: "Automation", icon: Bot, gradient: "from-[#caffbf] to-[#6bcb77]" },
+  { label: "AI & Data", icon: art.brain, gradient: "from-[#ffd6a5] to-[#ffb347]" },
+  { label: "Full Stack", icon: art.laptop, gradient: "from-[#bde0fe] to-[#89c2f0]" },
+  { label: "Automation", icon: art.robot, gradient: "from-[#caffbf] to-[#6bcb77]" },
 ]
 
 function GlassCard({
@@ -59,7 +57,7 @@ function FloatingDecor() {
   ]
 
   return (
-    <>
+    <div className="absolute inset-x-0 top-0 h-screen pointer-events-none" aria-hidden="true">
       {items.map((item, i) => (
         <motion.div
           key={i}
@@ -74,7 +72,7 @@ function FloatingDecor() {
           {item.type === "bracket" && <span className="decor-bracket">{item.text}</span>}
         </motion.div>
       ))}
-    </>
+    </div>
   )
 }
 
@@ -87,7 +85,7 @@ function PhoneMockup({
   tilt: number
   variant: 0 | 1
 }) {
-  const gradient = PROJECT_UI_GRADIENTS[variant]
+  const cover = getCover(project)
 
   return (
     <motion.a
@@ -99,26 +97,17 @@ function PhoneMockup({
       whileHover={{ scale: 1.06, rotate: tilt + 3 }}
       transition={{ type: "spring", stiffness: 260, damping: 18 }}
     >
-      <div className="h-full w-full rounded-[14px] overflow-hidden relative">
-        <div className="absolute inset-0" style={{ background: gradient }} />
-        <div className="relative h-full w-full p-2.5 flex flex-col">
-          <div className="flex gap-1 mb-2">
-            <span className="w-2 h-2 rounded-full bg-white/80" />
-            <span className="w-2 h-2 rounded-full bg-white/60" />
-            <span className="w-2 h-2 rounded-full bg-white/40" />
-          </div>
-          <div className="flex-1 flex flex-col gap-1.5">
-            <div className="h-6 rounded-lg bg-white/50" />
-            <div className="h-3 rounded-md bg-white/35 w-3/4" />
-            <div className="flex-1 rounded-xl bg-white/25 mt-1" />
-            <div className="flex gap-1">
-              <div className="h-8 flex-1 rounded-lg bg-white/40" />
-              <div className="h-8 flex-1 rounded-lg bg-white/30" />
-            </div>
-          </div>
-          <p className="font-display text-[9px] font-bold text-white/90 mt-2 leading-tight drop-shadow-sm">
-            {project.title}
-          </p>
+      <div className="phone-screen" style={{ backgroundColor: cover?.color ?? "#bde0fe" }}>
+        <img
+          src={cover?.src ?? getFallbackIcon(project)}
+          alt=""
+          className="phone-screen__art"
+          width={502}
+          height={502}
+        />
+        <div className="phone-screen__panel">
+          <p className="phone-screen__title">{project.title}</p>
+          {project.tags[0] && <span className="phone-screen__tag">{project.tags[0]}</span>}
         </div>
       </div>
     </motion.a>
@@ -152,8 +141,11 @@ function sortProjects(projects: GitHubProject[]) {
 
 export default function App() {
   const content = autoContent as AutoContent
-  const projects = useMemo(() => sortProjects(content.projects), [content.projects])
-  const phoneProjects = projects.filter((p) => p.url !== ARKA_REPO).slice(0, 2)
+  const projects = useMemo(
+    () => sortProjects(content.projects.filter((p) => !p.url.endsWith(`/${content.githubUsername}`))),
+    [content.projects, content.githubUsername],
+  )
+  const phoneProjects = projects.filter((p) => getCover(p)).slice(0, 2)
   const linkedInUrl = `https://linkedin.com/in/${content.linkedinUsername}`
 
   return (
@@ -178,17 +170,14 @@ export default function App() {
 
                   <div className="hero-scene w-full flex-1">
                     <FloatingCodeBrackets />
-                    <div className="hero-cloud" aria-hidden="true" />
-                    <div className="hero-figure">
-                      <img
-                        src={content.profileImage}
-                        alt="Sumit Mishra — developer portrait"
-                        className="hero-character"
-                        width={100}
-                        height={100}
-                      />
-                      <div className="hero-laptop" aria-hidden="true" />
-                    </div>
+                    <img
+                      src={art.hero}
+                      alt="Clay-style illustration of Sumit coding on a laptop while sitting on a cloud"
+                      className="hero-art"
+                      width={682}
+                      height={900}
+                      fetchPriority="high"
+                    />
                   </div>
                 </div>
               </GlassCard>
@@ -197,7 +186,7 @@ export default function App() {
               <GlassCard className="bento-skills bg-gradient-to-br from-white/55 to-[#caffbf]/25" delay={0.2}>
                 <h2 className="section-title">SKILLS</h2>
                 <div className="skills-grid">
-                  {featuredSkills.map(({ label, icon: Icon, gradient }, i) => (
+                  {featuredSkills.map(({ label, icon, gradient }, i) => (
                     <motion.div
                       key={label}
                       className="flex flex-col items-center text-center gap-2"
@@ -209,7 +198,7 @@ export default function App() {
                       <div
                         className={`clay-icon skill-icon bg-gradient-to-br ${gradient} flex items-center justify-center`}
                       >
-                        <Icon className="w-7 h-7 text-[#2d3436]/75" strokeWidth={2.2} />
+                        <img src={icon} alt="" className="skill-art" width={256} height={256} />
                       </div>
                       <span className="skill-label">{label}</span>
                     </motion.div>
@@ -237,7 +226,7 @@ export default function App() {
                       <PhoneMockup
                         key={project.url}
                         project={project}
-                        tilt={i === 0 ? -12 : 12}
+                        tilt={i === 0 ? -8 : 8}
                         variant={i as 0 | 1}
                       />
                     ))
@@ -261,10 +250,7 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="flex flex-col items-center gap-3 group"
                 >
-                  <div className="arka-cloud-icon">
-                    <div className="cloud-body" />
-                    <div className="lightning" />
-                  </div>
+                  <img src={art.cloud} alt="" className="arka-art" width={256} height={256} />
                   <div>
                     <p className="text-[10px] font-bold text-[#636e72] uppercase tracking-wider mb-0.5">
                       Powered by
@@ -282,10 +268,7 @@ export default function App() {
                 className="bento-contact bg-gradient-to-br from-[#ffd6a5]/25 to-white/55 flex flex-col items-center justify-between gap-4"
                 delay={0.35}
               >
-                <div className="contact-icon-wrap flex items-center justify-center">
-                  <div className="contact-owl" aria-hidden="true" />
-                  <div className="contact-envelope" aria-hidden="true" />
-                </div>
+                <img src={art.owl} alt="" className="contact-art" width={256} height={256} />
 
                 <QRCode url={linkedInUrl} />
 
@@ -326,6 +309,16 @@ export default function App() {
               </GlassCard>
             </div>
           </motion.div>
+
+          <LaunchRocket
+            onLaunch={() => document.getElementById("all-projects")?.scrollIntoView()}
+          />
+
+          <ProjectsSection
+            projects={projects}
+            githubUsername={content.githubUsername}
+            syncedAt={content.syncedAt}
+          />
 
           <motion.footer
             className="text-center mt-6 text-sm font-semibold text-[#636e72]/80"
