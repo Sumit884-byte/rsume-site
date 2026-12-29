@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import type { GitHubProject } from "../types/content"
 import { ARKA_REPO } from "../config/arka"
 import { getCover } from "../config/art"
+import { CATEGORIES, getCategories, type Category } from "../config/categories"
 import ProjectCard from "./ProjectCard"
 
 const INITIAL_COUNT = 12
@@ -24,12 +25,24 @@ function formatSyncedAt(iso: string) {
 
 export default function ProjectsSection({ projects, githubUsername, syncedAt }: ProjectsSectionProps) {
   const [showAll, setShowAll] = useState(false)
+  const [category, setCategory] = useState<Category | null>(null)
   // Illustrated projects lead; each group keeps its incoming (newest first) order.
   const ordered = useMemo(() => {
     const isFeatured = (p: GitHubProject) => p.url === ARKA_REPO || getCover(p) !== null
     return [...projects.filter(isFeatured), ...projects.filter((p) => !isFeatured(p))]
   }, [projects])
-  const visible = showAll ? ordered : ordered.slice(0, INITIAL_COUNT)
+  const filters = useMemo(
+    () =>
+      [null, ...CATEGORIES]
+        .map((value) => ({
+          value,
+          count: value ? projects.filter((p) => getCategories(p).includes(value)).length : projects.length,
+        }))
+        .filter(({ count }) => count > 0),
+    [projects],
+  )
+  const matching = category ? ordered.filter((p) => getCategories(p).includes(category)) : ordered
+  const visible = showAll ? matching : matching.slice(0, INITIAL_COUNT)
 
   if (projects.length === 0) return null
 
@@ -72,6 +85,27 @@ export default function ProjectsSection({ projects, githubUsername, syncedAt }: 
           </a>
         </div>
 
+        <div className="project-filters" role="group" aria-label="Filter projects by category">
+          {filters.map(({ value, count }) => (
+            <button
+              key={value ?? "all"}
+              type="button"
+              className="project-filter"
+              aria-pressed={category === value}
+              aria-controls="projects-grid"
+              onClick={() => {
+                setCategory(value)
+                setShowAll(false)
+              }}
+            >
+              {value ?? "All"} <span className="project-filter__count">{count}</span>
+            </button>
+          ))}
+        </div>
+        <p className="sr-only" role="status">
+          Showing {visible.length} of {matching.length} {category ?? ""} projects
+        </p>
+
         <div id="projects-grid" className="projects-grid">
           {visible.map((project, i) => (
             <ProjectCard
@@ -86,7 +120,7 @@ export default function ProjectsSection({ projects, githubUsername, syncedAt }: 
           ))}
         </div>
 
-        {projects.length > INITIAL_COUNT && (
+        {matching.length > INITIAL_COUNT && (
           <button
             type="button"
             className="clay-btn projects-dock__toggle"
@@ -94,7 +128,7 @@ export default function ProjectsSection({ projects, githubUsername, syncedAt }: 
             aria-controls="projects-grid"
             onClick={() => setShowAll((open) => !open)}
           >
-            {showAll ? "Show fewer" : `Show all ${projects.length} projects`}
+            {showAll ? "Show fewer" : `Show all ${matching.length} projects`}
           </button>
         )}
       </motion.div>
