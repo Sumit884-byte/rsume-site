@@ -670,6 +670,7 @@ body {
 }
 
 .project-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
@@ -752,6 +753,54 @@ body {
 
 .project-card__meta {
   margin-top: auto;
+}
+
+/* The title link covers the card; the buttons sit above it */
+.project-card__main-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+}
+
+.project-card__main-link:focus-visible {
+  outline: none;
+}
+
+.project-card__main-link:focus-visible::after,
+.project-card__link:focus-visible {
+  outline: 3px solid #2d3436;
+  outline-offset: 2px;
+}
+
+.project-card__links {
+  position: relative;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.project-card__link {
+  display: inline-flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: 2.25rem;
+  border-radius: 12px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #2d3436;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 0 rgba(45, 52, 54, 0.12);
+  transition: transform 0.2s ease;
+}
+
+.project-card__link:hover {
+  transform: translateY(-2px);
+}
+
+.project-card__link--primary {
+  background: #ffb347;
 }
 
 .project-card__pills {

@@ -1,9 +1,24 @@
 {
-  "syncedAt": "2026-12-29T14:50:41.593Z",
+  "syncedAt": "2026-12-29T19:08:50.380Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "First Witness",
+      "description": [
+        "A timed stroke-recognition trainer that measures where the minutes go between a stroke starting at home and the patient reaching a hospital that can treat it.",
+        "Built for NeuroQuest 2026."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/first-witness",
+      "liveUrl": "https://sumit884-byte.github.io/first-witness/",
+      "stars": 0,
+      "updatedAt": "2026-12-29T17:51:11Z",
+      "source": "github"
+    },
     {
       "title": "Rubble Lab",
       "description": [
@@ -11,7 +26,7 @@
         "Mac app, Unity + JavaScript."
       ],
       "tags": [
-        "JavaScript",
+        "C#",
         "disaster-response",
         "photogrammetry",
         "robotics",
@@ -19,8 +34,10 @@
         "simulation"
       ],
       "url": "https://github.com/Sumit884-byte/rubble-lab",
+      "liveUrl": "https://rubble-lab.vercel.app",
+      "videoUrl": "https://youtu.be/Zbp9sdQBPiE",
       "stars": 0,
-      "updatedAt": "2026-12-29T13:06:51Z",
+      "updatedAt": "2026-12-29T16:44:51Z",
       "source": "github"
     },
     {
@@ -32,6 +49,7 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/Re-entry",
+      "liveUrl": "https://4onv.github.io/Re-entry/",
       "stars": 0,
       "updatedAt": "2026-12-28T21:58:10Z",
       "source": "github"
@@ -49,6 +67,7 @@
         "post-quantum-cryptography"
       ],
       "url": "https://github.com/Sumit884-byte/cutover",
+      "videoUrl": "https://youtu.be/sBqh0w99ekg",
       "stars": 0,
       "updatedAt": "2026-12-28T15:35:55Z",
       "source": "github"
@@ -67,6 +86,7 @@
         "video-editing"
       ],
       "url": "https://github.com/Sumit884-byte/jadoo_studio",
+      "videoUrl": "https://youtu.be/rppP9pw_aI4",
       "stars": 0,
       "updatedAt": "2026-12-26T17:54:10Z",
       "source": "github"
@@ -87,6 +107,8 @@
         "robotics"
       ],
       "url": "https://github.com/Sumit884-byte/mirror-world-robots",
+      "liveUrl": "https://mirror-world-robots.vercel.app",
+      "videoUrl": "https://youtu.be/26EljI8QODM",
       "stars": 0,
       "updatedAt": "2026-12-26T17:52:04Z",
       "source": "github"
@@ -119,6 +141,8 @@
         "TypeScript"
       ],
       "url": "https://github.com/Sumit884-byte/SlopDesk",
+      "liveUrl": "https://sumit884-byte.github.io/SlopDesk/dashboard/",
+      "videoUrl": "https://youtu.be/tsuUm_lD0IE",
       "stars": 0,
       "updatedAt": "2026-12-23T17:40:57Z",
       "source": "github"
@@ -164,6 +188,8 @@
         "singing"
       ],
       "url": "https://github.com/Sumit884-byte/echopulse",
+      "liveUrl": "https://echopulse-six.vercel.app",
+      "videoUrl": "https://youtu.be/e6aANWrCATQ",
       "stars": 0,
       "updatedAt": "2026-12-22T21:22:56Z",
       "source": "github"
@@ -177,6 +203,7 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/ctg_escalate",
+      "liveUrl": "https://huggingface.co/spaces/wqerer/ctg-escalate",
       "stars": 2,
       "updatedAt": "2026-12-22T20:19:41Z",
       "source": "github"
@@ -190,6 +217,7 @@
         "TypeScript"
       ],
       "url": "https://github.com/Sumit884-byte/spotpulse",
+      "videoUrl": "https://youtu.be/YdKZUG6Lz4E",
       "stars": 0,
       "updatedAt": "2026-12-22T09:12:40Z",
       "source": "github"
@@ -242,6 +270,7 @@
         "hackathon"
       ],
       "url": "https://github.com/Sumit884-byte/garam-godi",
+      "liveUrl": "https://main.d2kswu0qge7jq1.amplifyapp.com",
       "stars": 0,
       "updatedAt": "2026-12-20T14:50:19Z",
       "source": "github"
@@ -260,6 +289,8 @@
         "hackathon"
       ],
       "url": "https://github.com/Sumit884-byte/SoundBrush",
+      "liveUrl": "https://sumit884-byte.github.io/SoundBrush/",
+      "videoUrl": "https://youtu.be/-IhX7EhYxRM",
       "stars": 1,
       "updatedAt": "2026-12-20T03:35:46Z",
       "source": "github"
@@ -286,6 +317,7 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/RepoRadar",
+      "liveUrl": "https://gitsearch12.netlify.app/",
       "stars": 0,
       "updatedAt": "2026-12-16T20:17:08Z",
       "source": "github"
@@ -299,6 +331,7 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/gitube",
+      "liveUrl": "https://gitube.vercel.app",
       "stars": 0,
       "updatedAt": "2026-12-16T00:09:55Z",
       "source": "github"
@@ -313,6 +346,8 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/memora",
+      "liveUrl": "https://memora-two-cyan.vercel.app",
+      "videoUrl": "https://youtu.be/ws2kqxZgZ6o",
       "stars": 0,
       "updatedAt": "2026-12-14T21:38:19Z",
       "source": "github"
@@ -326,6 +361,7 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/blind-santa-gift-court",
+      "liveUrl": "https://blind-santa-gift-court.vercel.app",
       "stars": 0,
       "updatedAt": "2026-12-13T22:33:50Z",
       "source": "github"
@@ -352,6 +388,7 @@
         "TypeScript"
       ],
       "url": "https://github.com/Sumit884-byte/Lipwise",
+      "liveUrl": "https://lipwise.vercel.app",
       "stars": 0,
       "updatedAt": "2026-12-12T14:40:11Z",
       "source": "github"
@@ -365,6 +402,7 @@
         "TypeScript"
       ],
       "url": "https://github.com/Sumit884-byte/date_seriously",
+      "liveUrl": "https://date-seriously.vercel.app",
       "stars": 0,
       "updatedAt": "2026-12-11T08:39:36Z",
       "source": "github"
@@ -379,6 +417,8 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/PromptPrune",
+      "liveUrl": "https://promptprune.vercel.app",
+      "videoUrl": "https://youtu.be/riTdBEd1fUg",
       "stars": 0,
       "updatedAt": "2026-12-10T19:17:32Z",
       "source": "github"
@@ -392,6 +432,8 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/Limbo",
+      "liveUrl": "https://limbo-fawn-one.vercel.app",
+      "videoUrl": "https://youtu.be/BJkxDVKdRvI",
       "stars": 0,
       "updatedAt": "2026-12-10T16:18:03Z",
       "source": "github"
@@ -431,6 +473,8 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/SafeMap",
+      "liveUrl": "https://safemap-beta.vercel.app",
+      "videoUrl": "https://youtu.be/2YnUV_yI1-Y",
       "stars": 0,
       "updatedAt": "2026-12-06T23:03:14Z",
       "source": "github"
@@ -446,6 +490,7 @@
         "relate-neo4j-hackathon"
       ],
       "url": "https://github.com/Sumit884-byte/RecallLedger",
+      "videoUrl": "https://youtu.be/SH2G1I-qAoc",
       "stars": 0,
       "updatedAt": "2026-12-05T20:06:11Z",
       "source": "github"
@@ -473,6 +518,7 @@
         "TypeScript"
       ],
       "url": "https://github.com/Sumit884-byte/shadow-akhara",
+      "liveUrl": "https://shadow-akhara.vercel.app",
       "stars": 0,
       "updatedAt": "2026-11-30T19:24:24Z",
       "source": "github"
@@ -486,6 +532,7 @@
         "TypeScript"
       ],
       "url": "https://github.com/Sumit884-byte/ProveCode",
+      "liveUrl": "https://provecode-indol.vercel.app",
       "stars": 1,
       "updatedAt": "2026-11-29T09:18:24Z",
       "source": "github"
@@ -525,6 +572,8 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/Paypilot-AI",
+      "liveUrl": "https://paypilot-ai-chi.vercel.app",
+      "videoUrl": "https://youtu.be/S6RLEg1N8mg",
       "stars": 0,
       "updatedAt": "2026-11-11T20:23:31Z",
       "source": "github"
@@ -569,6 +618,7 @@
         "assistant-personnel"
       ],
       "url": "https://github.com/Sumit884-byte/arka",
+      "liveUrl": "https://arka-agent.mintlify.site/",
       "stars": 4,
       "updatedAt": "2026-10-11T08:13:59Z",
       "source": "github"
@@ -580,6 +630,7 @@
       ],
       "tags": [],
       "url": "https://github.com/Sumit884-byte/Sumit884-byte",
+      "liveUrl": "https://rsume-site-ruby.vercel.app/",
       "stars": 0,
       "updatedAt": "2026-10-08T06:26:17Z",
       "source": "github"
@@ -617,6 +668,7 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/beautiful_3d_space",
+      "liveUrl": "https://beautiful-3d-space.vercel.app",
       "stars": 1,
       "updatedAt": "2026-09-28T05:35:45Z",
       "source": "github"
@@ -658,6 +710,7 @@
         "TypeScript"
       ],
       "url": "https://github.com/Sumit884-byte/techfocus",
+      "liveUrl": "https://techfocus-beta.vercel.app",
       "stars": 1,
       "updatedAt": "2026-09-18T17:03:26Z",
       "source": "github"
@@ -684,6 +737,7 @@
         "JavaScript"
       ],
       "url": "https://github.com/Sumit884-byte/computer-history",
+      "liveUrl": "https://computerhistory-five.vercel.app",
       "stars": 0,
       "updatedAt": "2026-08-14T16:47:17Z",
       "source": "github"
@@ -697,6 +751,7 @@
         "HTML"
       ],
       "url": "https://github.com/Sumit884-byte/tasty_noodles",
+      "liveUrl": "https://tastynoodles.vercel.app",
       "stars": 0,
       "updatedAt": "2026-08-10T14:32:25Z",
       "source": "github"
@@ -711,6 +766,7 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/battlebots-analytics",
+      "liveUrl": "https://battlebots-analytics.vercel.app",
       "stars": 0,
       "updatedAt": "2026-08-01T16:24:41Z",
       "source": "github"

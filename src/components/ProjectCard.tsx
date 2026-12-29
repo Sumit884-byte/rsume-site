@@ -1,4 +1,4 @@
-import { Star } from "lucide-react"
+import { ExternalLink, Github, Play, Star } from "lucide-react"
 import { motion, type HTMLMotionProps } from "framer-motion"
 import type { GitHubProject } from "../types/content"
 import { fallbackIcon, getCover } from "../config/art"
@@ -15,19 +15,21 @@ const CARD_GRADIENTS = [
 type ProjectCardProps = {
   project: GitHubProject
   index?: number
-} & HTMLMotionProps<"a">
+} & HTMLMotionProps<"article">
 
 export default function ProjectCard({ project, index = 0, ...motionProps }: ProjectCardProps) {
   const cover = getCover(project)
   const languages = project.languages ?? []
   const description = project.description.join(" ")
+  const links = [
+    { label: "Live", href: project.liveUrl, icon: ExternalLink, primary: true },
+    { label: "Video", href: project.videoUrl, icon: Play, primary: false },
+    { label: "Code", href: project.url, icon: Github, primary: false },
+  ].filter((link) => link.href)
   const gradient = CARD_GRADIENTS[index % CARD_GRADIENTS.length]
 
   return (
-    <motion.a
-      href={project.url}
-      target="_blank"
-      rel="noopener noreferrer"
+    <motion.article
       className={`glass-card project-card ${gradient}`}
       whileHover={{ y: -4 }}
       transition={{ type: "spring", stiffness: 260, damping: 18 }}
@@ -45,7 +47,11 @@ export default function ProjectCard({ project, index = 0, ...motionProps }: Proj
       </div>
 
       <div className="project-card__top">
-        <h3 className="project-card__title">{project.title}</h3>
+        <h3 className="project-card__title">
+          <a href={project.liveUrl ?? project.url} target="_blank" rel="noopener noreferrer" className="project-card__main-link">
+            {project.title}
+          </a>
+        </h3>
         <span className="project-card__stars" aria-label={`${project.stars} stars`}>
           <Star className={`w-3 h-3 ${project.stars > 0 ? "fill-[#ffd93d] text-[#ffd93d]" : "text-[#636e72]/35"}`} />
           {project.stars}
@@ -74,6 +80,22 @@ export default function ProjectCard({ project, index = 0, ...motionProps }: Proj
           </div>
         )}
       </div>
-    </motion.a>
+
+      <div className="project-card__links">
+        {links.map(({ label, href, icon: Icon, primary }) => (
+          <a
+            key={label}
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${project.title}: ${label}`}
+            className={`project-card__link ${primary ? "project-card__link--primary" : ""}`}
+          >
+            <Icon className="w-3.5 h-3.5" aria-hidden="true" />
+            {label}
+          </a>
+        ))}
+      </div>
+    </motion.article>
   )
 }

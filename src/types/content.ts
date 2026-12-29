@@ -4,6 +4,8 @@ export interface GitHubProject {
   tags: string[]
   languages?: string[]
   url: string
+  liveUrl?: string
+  videoUrl?: string
   stars: number
   updatedAt: string
   source: "github"

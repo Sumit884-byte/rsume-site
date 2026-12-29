@@ -27,6 +27,52 @@ function formatRepoTitle(name) {
     .join(" ")
 }
 
+const DEPLOY_URL =
+  /https:\/\/(?:huggingface\.co\/spaces\/[\w./-]+|[\w.-]+\.(?:vercel\.app|netlify\.app|github\.io|pages\.dev|web\.app|onrender\.com|amplifyapp\.com|hf\.space)[\w./-]*)/
+const VIDEO_ID = /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([\w-]{11})/
+
+/** README text without images, code and table rows, where URLs are examples or widgets. */
+function readmeProse(markdown) {
+  return markdown
+    .replace(/```[\s\S]*?```/g, "")
+    .replace(/`[^`\n]*`/g, "")
+    .replace(/<img[^>]*>/g, "")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+    .replace(/^\s*\|.*$/gm, "")
+}
+
+async function isGone(url) {
+  try {
+    const response = await fetch(url, { signal: AbortSignal.timeout(10_000) })
+    return response.status === 404 || response.status === 410
+  } catch {
+    return false // Timeouts can be temporary, so keep the link.
+  }
+}
+
+/** Live site and demo video, from the repo's homepage field and then its README. */
+async function fetchProjectLinks(repo, previous) {
+  let readme = ""
+  const response = await fetch(`https://api.github.com/repos/${repo.full_name}/readme`, {
+    headers: { ...githubHeaders, Accept: "application/vnd.github.raw+json" },
+  }).catch(() => null)
+  if (response?.ok) {
+    readme = await response.text()
+  } else if (response?.status !== 404) {
+    return { liveUrl: previous?.liveUrl, videoUrl: previous?.videoUrl }
+  }
+
+  const homepage = repo.homepage?.trim() || ""
+  const videoId = (homepage.match(VIDEO_ID) ?? readme.match(VIDEO_ID))?.[1]
+  const homepageIsSite = /^https?:\/\//.test(homepage) && !VIDEO_ID.test(homepage)
+  const liveUrl = homepageIsSite ? homepage : readmeProse(readme).match(DEPLOY_URL)?.[0].replace(/[.]+$/, "")
+
+  return {
+    liveUrl: liveUrl && !(await isGone(liveUrl)) ? liveUrl : undefined,
+    videoUrl: videoId ? `https://youtu.be/${videoId}` : undefined,
+  }
+}
+
 function readExistingContent() {
   if (!existsSync(OUTPUT)) return null
   try {
@@ -44,7 +90,7 @@ async function fetchJson(url, options = {}) {
   return response.json()
 }
 
-async function fetchGitHubProjects() {
+async function fetchGitHubProjects(existingProjects) {
   const repos = await fetchJson(
     `https://api.github.com/users/${GITHUB_USERNAME}/repos?per_page=100&sort=updated&type=owner`,
     { headers: githubHeaders },
@@ -72,6 +118,11 @@ async function fetchGitHubProjects() {
         ? description.split(/\.\s+/).filter(Boolean).map((part) => (part.endsWith(".") ? part : `${part}.`))
         : [`Open-source project hosted on GitHub.`]
 
+      const links = await fetchProjectLinks(
+        repo,
+        existingProjects.find((project) => project.url === repo.html_url),
+      )
+
       const tags = [...new Set([repo.language, ...topics].filter(Boolean))].slice(0, 6)
 
       return {
@@ -79,6 +130,7 @@ async function fetchGitHubProjects() {
         description: descriptionPoints,
         tags,
         url: repo.html_url,
+        ...links,
         stars: repo.stargazers_count,
         updatedAt: repo.updated_at,
         source: "github",
@@ -97,7 +149,7 @@ async function main() {
 
   try {
     console.log(`Syncing GitHub projects for @${GITHUB_USERNAME}...`)
-    projects = await fetchGitHubProjects()
+    projects = await fetchGitHubProjects(projects)
     githubSynced = true
     console.log(`Found ${projects.length} public repositories.`)
   } catch (error) {

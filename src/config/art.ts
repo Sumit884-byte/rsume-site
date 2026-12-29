@@ -37,6 +37,7 @@ const COVERS: Record<string, string> = {
   threejs_demo: "#c3a0f5",
   gmail_notifier: "#ffa3c4",
   // Composed from Microsoft Fluent Emoji 3D (MIT, see covers/LICENSE-fluentui-emoji.txt)
+  "first-witness": "#c5abf0",
   "Re-entry": "#ffb894",
   "SlopDesk": "#8cc8f8",
   "calc-kit": "#a9e8bd",
