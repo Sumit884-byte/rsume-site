@@ -1,5 +1,5 @@
 import { useMemo, type ReactNode } from "react"
-import { ExternalLink, Github, Linkedin, Mail } from "lucide-react"
+import { ArrowDown, Github, Linkedin, Mail } from "lucide-react"
 import { motion } from "framer-motion"
 import autoContent from "./data/auto-content.json"
 import { ARKA_REPO } from "./config/arka"
@@ -242,13 +242,11 @@ export default function App() {
                 <div className="flex items-center justify-between mb-3">
                   <h2 className="section-title !mb-0">PROJECTS</h2>
                   <a
-                    href={`https://github.com/${content.githubUsername}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="#all-projects"
                     className="text-xs font-bold text-[#2d3436] hover:text-[#2d3436] flex items-center gap-1"
                   >
                     View all
-                    <ExternalLink className="w-3 h-3" />
+                    <ArrowDown className="w-3 h-3" />
                   </a>
                 </div>
                 <div className="project-row">

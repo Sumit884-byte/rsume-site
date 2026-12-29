@@ -26,6 +26,7 @@ export default function CustomCursor() {
 
     const onMove = (e: MouseEvent) => {
       pos.current = { x: e.clientX, y: e.clientY }
+      if (!frame.current) frame.current = requestAnimationFrame(animate)
       setVisible(true)
     }
 
@@ -54,10 +55,11 @@ export default function CustomCursor() {
         glowRef.current.style.transform = transform
       }
 
-      frame.current = requestAnimationFrame(animate)
+      // Stop once the cursor has caught up; the next mouse move starts it again.
+      const distance = Math.hypot(pos.current.x - smoothPos.current.x, pos.current.y - smoothPos.current.y)
+      frame.current = distance > 0.1 ? requestAnimationFrame(animate) : 0
     }
 
-    frame.current = requestAnimationFrame(animate)
     document.addEventListener("mousemove", onMove)
     document.addEventListener("mouseover", onOver)
     document.addEventListener("mouseenter", onEnter)

@@ -1,0 +1,14 @@
+{
+  "name": "Sumit Mishra",
+  "short_name": "Sumit",
+  "description": "Portfolio of Sumit Mishra: AI tools, automation and full-stack apps.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffe9a0",
+  "theme_color": "#fbe49c",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
