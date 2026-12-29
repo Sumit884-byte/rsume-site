@@ -825,3 +825,25 @@ body {
     animation: none !important;
   }
 }
+
+/* Phones: cards sit straight on the background, with no panel around them */
+@media (max-width: 767px) {
+  .glass-shell,
+  .projects-dock__shell {
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .glass-card:not(.projects-dock__shell) {
+    background-color: rgba(255, 255, 255, 0.66);
+  }
+
+  .projects-dock__header {
+    padding-inline: 0.5rem;
+  }
+}
