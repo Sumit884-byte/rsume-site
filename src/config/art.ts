@@ -7,6 +7,12 @@ export const art = {
   brain: `${ART}/icon-brain.webp`,
   laptop: `${ART}/icon-laptop.webp`,
   robot: `${ART}/icon-robot.webp`,
+  // Microsoft Fluent Emoji 3D (MIT, see covers/LICENSE-fluentui-emoji.txt)
+  languages: `${ART}/icon-languages.webp`,
+  data: `${ART}/icon-data.webp`,
+  media: `${ART}/icon-media.webp`,
+  games: `${ART}/icon-games.webp`,
+  tools: `${ART}/icon-tools.webp`,
   floatCode: `${ART}/float-code.webp`,
   floatMoon: `${ART}/float-moon.webp`,
   floatCube: `${ART}/float-cube.webp`,

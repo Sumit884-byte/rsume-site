@@ -11,10 +11,55 @@ import ProjectsSection from "./components/ProjectsSection"
 import { art, fallbackIcon, getCover } from "./config/art"
 import "./App.css"
 
-const featuredSkills = [
-  { label: "AI & Data", icon: art.brain, gradient: "from-[#ffd6a5] to-[#ffb347]" },
-  { label: "Full Stack", icon: art.laptop, gradient: "from-[#bde0fe] to-[#89c2f0]" },
-  { label: "Automation", icon: art.robot, gradient: "from-[#caffbf] to-[#6bcb77]" },
+const skillGroups = [
+  {
+    label: "AI Agents",
+    icon: art.brain,
+    gradient: "from-[#ffd6a5] to-[#ffb347]",
+    skills: ["LLMs", "RAG", "MCP", "Ollama", "OpenAI", "Gemini"],
+  },
+  {
+    label: "Data & ML",
+    icon: art.data,
+    gradient: "from-[#fff0b3] to-[#ffd95e]",
+    skills: ["pandas", "NumPy", "scikit-learn", "SQLite", "Forecasting"],
+  },
+  {
+    label: "Full Stack",
+    icon: art.laptop,
+    gradient: "from-[#bde0fe] to-[#89c2f0]",
+    skills: ["React", "Next.js", "Tailwind CSS", "Vite", "Node.js", "FastAPI"],
+  },
+  {
+    label: "Automation",
+    icon: art.robot,
+    gradient: "from-[#caffbf] to-[#6bcb77]",
+    skills: ["Browser automation", "Scheduled bots", "CLI tools", "Playwright"],
+  },
+  {
+    label: "Vision & Audio",
+    icon: art.media,
+    gradient: "from-[#ffc8dd] to-[#ff9fbf]",
+    skills: ["OpenCV", "MediaPipe", "Whisper", "Text to speech", "FFmpeg"],
+  },
+  {
+    label: "3D & Games",
+    icon: art.games,
+    gradient: "from-[#dcc8fb] to-[#b795ee]",
+    skills: ["three.js", "Unity", "WebGL", "Rapier physics"],
+  },
+  {
+    label: "Languages",
+    icon: art.languages,
+    gradient: "from-[#ffd3c2] to-[#ffa585]",
+    skills: ["Python", "TypeScript", "JavaScript", "Rust", "C#", "HTML & CSS"],
+  },
+  {
+    label: "Cloud & Tools",
+    icon: art.tools,
+    gradient: "from-[#c4f1ec] to-[#7fd3ca]",
+    skills: ["Docker", "AWS", "Vercel", "PyPI", "GitHub Actions"],
+  },
 ]
 
 function GlassCard({
@@ -174,39 +219,33 @@ export default function App() {
                 </div>
               </GlassCard>
 
-              {/* Skills — top middle */}
-              <GlassCard className="bento-skills bg-gradient-to-br from-white/55 to-[#caffbf]/25" delay={0.2}>
+              {/* Skills — full-width row; second on phones */}
+              <GlassCard className="bento-skills" delay={0.2}>
                 <h2 className="section-title">SKILLS</h2>
-                <div className="skills-grid">
-                  {featuredSkills.map(({ label, icon, gradient }, i) => (
-                    <motion.div
-                      key={label}
-                      className="flex flex-col items-center text-center gap-2"
-                      initial={{ opacity: 0, scale: 0.85 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      transition={{ delay: 0.35 + i * 0.08 }}
-                      whileHover={{ y: -4 }}
-                    >
-                      <div
-                        className={`clay-icon skill-icon bg-gradient-to-br ${gradient} flex items-center justify-center`}
-                      >
+                <ul className="skills-grid">
+                  {skillGroups.map(({ label, icon, gradient, skills }) => (
+                    <li key={label} className="skill-group">
+                      <div className={`clay-icon skill-icon bg-gradient-to-br ${gradient} flex items-center justify-center`}>
                         <img src={icon} alt="" className="skill-art" width={256} height={256} />
                       </div>
-                      <span className="skill-label">{label}</span>
-                    </motion.div>
+                      <div>
+                        <h3 className="skill-label">{label}</h3>
+                        <p className="skill-list">{skills.join(", ")}</p>
+                      </div>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </GlassCard>
 
-              {/* Projects — bottom middle */}
-              <GlassCard className="bento-projects bg-gradient-to-br from-white/50 to-[#ffc8dd]/20" delay={0.25}>
+              {/* Projects — top middle */}
+              <GlassCard className="bento-projects" delay={0.25}>
                 <div className="flex items-center justify-between mb-3">
                   <h2 className="section-title !mb-0">PROJECTS</h2>
                   <a
                     href={`https://github.com/${content.githubUsername}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[10px] font-bold text-[#636e72] hover:text-[#2d3436] flex items-center gap-1"
+                    className="text-xs font-bold text-[#2d3436] hover:text-[#2d3436] flex items-center gap-1"
                   >
                     View all
                     <ExternalLink className="w-3 h-3" />
@@ -233,7 +272,7 @@ export default function App() {
 
               {/* Contact — right */}
               <GlassCard
-                className="bento-contact bg-gradient-to-br from-[#ffd6a5]/25 to-white/55 flex flex-col items-center justify-center gap-6"
+                className="bento-contact flex flex-col items-center justify-center gap-6"
                 delay={0.35}
               >
                 <img src={art.owl} alt="" className="contact-art" width={256} height={256} />
