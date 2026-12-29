@@ -7,7 +7,11 @@ export const art = {
   brain: `${ART}/icon-brain.webp`,
   laptop: `${ART}/icon-laptop.webp`,
   robot: `${ART}/icon-robot.webp`,
-  cloud: `${ART}/icon-cloud.webp`,
+  floatCode: `${ART}/float-code.webp`,
+  floatMoon: `${ART}/float-moon.webp`,
+  floatCube: `${ART}/float-cube.webp`,
+  floatBall: `${ART}/float-ball.webp`,
+  floatCone: `${ART}/float-cone.webp`,
   owl: `${ART}/icon-owl.webp`,
   rocket: `${ART}/icon-rocket.webp`,
 } as const

@@ -26,25 +26,34 @@ const letterVariants = {
   },
 }
 
-export default function AnimatedHeroTitle() {
-  const letters = "SUMIT.WEB".split("")
+const LETTERS = [
+  { letter: "s", width: 348 },
+  { letter: "u", width: 401 },
+  { letter: "m", width: 482 },
+  { letter: "i", width: 139 },
+  { letter: "t", width: 389 },
+]
 
+export default function AnimatedHeroTitle() {
   return (
     <motion.h1
-      className="hero-title hero-title--animated text-3d-rainbow tracking-tight"
+      className="hero-title"
       variants={containerVariants}
       initial="hidden"
       animate="visible"
-      aria-label="SUMIT.WEB"
+      aria-label="Sumit"
     >
-      {letters.map((letter, index) => (
-        <motion.span
-          key={`${letter}-${index}`}
+      {LETTERS.map(({ letter, width }) => (
+        <motion.img
+          key={letter}
+          src={`/images/art/title-${letter}.webp`}
+          alt=""
+          width={width}
+          height={491}
           className="hero-title__letter"
           variants={letterVariants}
-        >
-          {letter}
-        </motion.span>
+          whileHover={{ y: -8, rotate: -4 }}
+        />
       ))}
     </motion.h1>
   )

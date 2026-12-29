@@ -1,10 +1,10 @@
 import { useMemo, type ReactNode } from "react"
-import { ExternalLink, Github, Linkedin, Mail, Zap } from "lucide-react"
+import { ExternalLink, Github, Linkedin, Mail } from "lucide-react"
 import { motion } from "framer-motion"
 import autoContent from "./data/auto-content.json"
-import { ARKA_REPO, arkaLinks } from "./config/arka"
+import { ARKA_REPO } from "./config/arka"
 import type { AutoContent, GitHubProject } from "./types/content"
-import FloatingCodeBrackets from "./components/FloatingCodeBrackets"
+import FloatingObjects from "./components/FloatingObjects"
 import AnimatedHeroTitle from "./components/AnimatedHeroTitle"
 import LaunchRocket from "./components/LaunchRocket"
 import ProjectsSection from "./components/ProjectsSection"
@@ -46,8 +46,9 @@ function SceneBackground() {
 
 function FloatingDecor() {
   const items = [
-    { className: "top-[18%] right-[8%]", text: "</>", delay: 0.2 },
-    { className: "bottom-[12%] right-[10%]", text: "{ }", delay: 0.3 },
+    { src: art.floatCone, className: "top-[46%] left-[2.5%]", delay: 0.2 },
+    { src: art.floatCube, className: "top-[14%] right-[2.5%]", delay: 0.3 },
+    { src: art.floatBall, className: "bottom-[16%] right-[3%]", delay: 0.4 },
   ]
 
   return (
@@ -60,7 +61,7 @@ function FloatingDecor() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.6 + item.delay, duration: 0.5 }}
         >
-          <span className="decor-bracket">{item.text}</span>
+          <img src={item.src} alt="" className="float-decor__img" />
         </motion.div>
       ))}
     </div>
@@ -160,7 +161,7 @@ export default function App() {
                   <p className="hero-subtitle">Dream Coder</p>
 
                   <div className="hero-scene w-full flex-1">
-                    <FloatingCodeBrackets />
+                    <FloatingObjects />
                     <img
                       src={art.hero}
                       alt="Clay-style illustration of Sumit coding on a laptop while sitting on a cloud"
@@ -230,33 +231,9 @@ export default function App() {
                 </div>
               </GlassCard>
 
-              {/* Powered by Arka — right top */}
+              {/* Contact — right */}
               <GlassCard
-                className="bento-arka bg-gradient-to-br from-[#bde0fe]/35 to-white/55 flex flex-col items-center justify-center text-center !py-5"
-                delay={0.3}
-              >
-                <a
-                  href={arkaLinks.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex flex-col items-center gap-3 group"
-                >
-                  <img src={art.cloud} alt="" className="arka-art" width={256} height={256} />
-                  <div>
-                    <p className="text-[10px] font-bold text-[#636e72] uppercase tracking-wider mb-0.5">
-                      Powered by
-                    </p>
-                    <p className="font-display text-xl font-bold text-[#2d3436] group-hover:text-[#4aa3cf] transition-colors flex items-center gap-1.5 justify-center">
-                      <Zap className="w-4 h-4 text-[#ffd93d] fill-[#ffd93d]" />
-                      Arka
-                    </p>
-                  </div>
-                </a>
-              </GlassCard>
-
-              {/* Contact — right bottom */}
-              <GlassCard
-                className="bento-contact bg-gradient-to-br from-[#ffd6a5]/25 to-white/55 flex flex-col items-center justify-between gap-4"
+                className="bento-contact bg-gradient-to-br from-[#ffd6a5]/25 to-white/55 flex flex-col items-center justify-center gap-6"
                 delay={0.35}
               >
                 <img src={art.owl} alt="" className="contact-art" width={256} height={256} />
