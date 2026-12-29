@@ -94,7 +94,7 @@ body {
   background: #ffdf8a url("/images/art/bg-desktop.webp") center bottom / cover no-repeat;
 }
 
-@media (max-width: 767px), (orientation: portrait) {
+@media (width < 768px), (orientation: portrait) {
   .scene-bg {
     background-image: url("/images/art/bg-mobile.webp");
   }
@@ -240,21 +240,21 @@ body {
   min-height: 300px;
 }
 
-@media (max-width: 767px) {
+@media (width < 768px) {
   .phone-mockup {
     width: 112px;
   }
 }
 
 /* The shell fills the width here, so side objects would hide behind it */
-@media (max-width: 1279px) {
+@media (width < 1280px) {
   .float-decor {
     display: none;
   }
 }
 
 /* Tablet (768–1023px) — Arka 2-column bento */
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (width >= 768px) and (width < 1024px) {
   .app-content {
     padding: 1.5rem;
   }
@@ -313,7 +313,7 @@ body {
 }
 
 /* Desktop (1024px+) — full 3-column bento */
-@media (min-width: 1024px) {
+@media (width >= 1024px) {
   .app-content {
     padding: 3rem;
   }
@@ -901,14 +901,14 @@ body {
   }
 }
 
-@media (min-width: 1200px) {
+@media (width >= 1200px) {
   .skills-grid {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
 /* Phones and tablets: cards sit straight on the background, with no panel around them */
-@media (max-width: 1279px) {
+@media (width < 1280px) {
   .glass-shell,
   .projects-dock__shell {
     padding: 0;
@@ -928,7 +928,7 @@ body {
 }
 
 /* Tablet held upright: name beside the character instead of above it */
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (width >= 768px) and (width < 1024px) {
   .bento-hero {
     min-height: 0;
   }
@@ -974,7 +974,7 @@ body {
 }
 
 /* Tablet held sideways and small laptops */
-@media (min-width: 1024px) and (max-width: 1279px) {
+@media (width >= 1024px) and (width < 1280px) {
   .app-content {
     padding: 1.75rem;
   }
@@ -997,7 +997,7 @@ body {
 }
 
 /* All the filters on one row at 1024px, the width of an iPad held sideways */
-@media (min-width: 1024px) and (max-width: 1151px) {
+@media (width >= 1024px) and (width < 1152px) {
   .project-filters {
     gap: 0.3rem;
   }
@@ -1005,5 +1005,47 @@ body {
   .project-filter {
     padding-inline: 0.5rem;
     font-size: 0.8125rem;
+  }
+}
+
+/* Short laptop screens (Windows at 125-175%): shrink the character so the top row fits */
+@media (width >= 1024px) and (height < 700px) {
+  .bento-hero {
+    min-height: 0;
+  }
+
+  .hero-art {
+    height: clamp(270px, calc(100vh - 260px), 400px);
+  }
+}
+
+/* Large monitors and zoomed-out browsers: enlarge the page instead of leaving a small column */
+@media (width >= 1800px) and (height >= 800px) {
+  .page-scale {
+    zoom: 1.15;
+  }
+}
+
+@media (width >= 2400px) and (height >= 1000px) {
+  .page-scale {
+    zoom: 1.45;
+  }
+}
+
+@media (width >= 3000px) and (height >= 1300px) {
+  .page-scale {
+    zoom: 1.8;
+  }
+}
+
+@media (width >= 3700px) and (height >= 1700px) {
+  .page-scale {
+    zoom: 2.3;
+  }
+}
+
+@media (width >= 4800px) and (height >= 2300px) {
+  .page-scale {
+    zoom: 3;
   }
 }

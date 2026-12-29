@@ -191,7 +191,7 @@ export default function App() {
       <FloatingDecor />
 
       <div className="app-content relative z-10 min-h-screen flex items-center justify-center pointer-events-none">
-        <div className="w-full max-w-6xl">
+        <div className="page-scale w-full max-w-6xl">
           <motion.div
             className="glass-shell pointer-events-auto"
             initial={{ opacity: 0, y: 30, scale: 0.98 }}
