@@ -1,9 +1,41 @@
 {
-  "syncedAt": "2026-12-28T16:07:55.354Z",
+  "syncedAt": "2026-12-29T14:50:41.593Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Rubble Lab",
+      "description": [
+        "Turn a video of a collapsed building into a 3D site and test which rescue robots can cross it.",
+        "Mac app, Unity + JavaScript."
+      ],
+      "tags": [
+        "JavaScript",
+        "disaster-response",
+        "photogrammetry",
+        "robotics",
+        "search-and-rescue",
+        "simulation"
+      ],
+      "url": "https://github.com/Sumit884-byte/rubble-lab",
+      "stars": 0,
+      "updatedAt": "2026-12-29T13:06:51Z",
+      "source": "github"
+    },
+    {
+      "title": "Re Entry",
+      "description": [
+        "Open-source project hosted on GitHub."
+      ],
+      "tags": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Sumit884-byte/Re-entry",
+      "stars": 0,
+      "updatedAt": "2026-12-28T21:58:10Z",
+      "source": "github"
+    },
     {
       "title": "Cutover",
       "description": [
@@ -19,17 +51,6 @@
       "url": "https://github.com/Sumit884-byte/cutover",
       "stars": 0,
       "updatedAt": "2026-12-28T15:35:55Z",
-      "source": "github"
-    },
-    {
-      "title": "Re Entry",
-      "description": [
-        "Open-source project hosted on GitHub."
-      ],
-      "tags": [],
-      "url": "https://github.com/Sumit884-byte/Re-entry",
-      "stars": 0,
-      "updatedAt": "2026-12-27T20:34:59Z",
       "source": "github"
     },
     {
