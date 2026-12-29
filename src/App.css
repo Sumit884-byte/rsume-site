@@ -156,7 +156,7 @@ body {
   height: 1em;
   width: auto;
   transform-origin: center bottom;
-  filter: drop-shadow(0 8px 8px rgba(45, 52, 54, 0.2));
+  filter: drop-shadow(0 7px 7px rgba(150, 95, 50, 0.24));
 }
 
 /* ── Floating clay objects (hero) ── */

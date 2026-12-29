@@ -27,11 +27,11 @@ const letterVariants = {
 }
 
 const LETTERS = [
-  { letter: "s", width: 348 },
-  { letter: "u", width: 401 },
-  { letter: "m", width: 482 },
-  { letter: "i", width: 139 },
-  { letter: "t", width: 389 },
+  { letter: "s", width: 334 },
+  { letter: "u", width: 398 },
+  { letter: "m", width: 479 },
+  { letter: "i", width: 133 },
+  { letter: "t", width: 386 },
 ]
 
 export default function AnimatedHeroTitle() {
@@ -49,7 +49,7 @@ export default function AnimatedHeroTitle() {
           src={`/images/art/title-${letter}.webp`}
           alt=""
           width={width}
-          height={491}
+          height={465}
           className="hero-title__letter"
           variants={letterVariants}
           whileHover={{ y: -8, rotate: -4 }}
