@@ -32,6 +32,45 @@ const COVERS: Record<string, string> = {
   stock_analyzer: "#ffe07a",
   threejs_demo: "#c3a0f5",
   gmail_notifier: "#ffa3c4",
+  // Composed from Microsoft Fluent Emoji 3D (MIT, see covers/LICENSE-fluentui-emoji.txt)
+  "Re-entry": "#ffb894",
+  "SlopDesk": "#8cc8f8",
+  "calc-kit": "#a9e8bd",
+  "Trishul": "#fde28a",
+  "ctg_escalate": "#c5abf0",
+  "hireability-platform": "#fdb0c8",
+  "RepoRadar": "#8cc8f8",
+  "gitube": "#ffb894",
+  "blind-santa-gift-court": "#a9e8bd",
+  "QPulse": "#c5abf0",
+  "Lipwise": "#fdb0c8",
+  "date_seriously": "#fde28a",
+  "PromptPrune": "#a9e8bd",
+  "Limbo": "#c5abf0",
+  "BumpTrue": "#fdb0c8",
+  "Rangoli": "#ffb894",
+  "SafeMap": "#8cc8f8",
+  "RecallLedger": "#fde28a",
+  "summarize_pdfs": "#fde28a",
+  "shadow-akhara": "#ffb894",
+  "ProveCode": "#a9e8bd",
+  "sigmaAgent": "#c5abf0",
+  "Paypilot-AI": "#8cc8f8",
+  "scrapwisest": "#fdb0c8",
+  "AgentGuard": "#8cc8f8",
+  "arka": "#fde28a",
+  "kept": "#a9e8bd",
+  "browser_agent": "#ffb894",
+  "beautiful_3d_space": "#c5abf0",
+  "dub_movie": "#fdb0c8",
+  "linkedin_connection_bot": "#8cc8f8",
+  "techfocus": "#a9e8bd",
+  "hireability-prediction": "#c5abf0",
+  "computer-history": "#fde28a",
+  "tasty_noodles": "#ffb894",
+  "battlebots-analytics": "#fdb0c8",
+  "css-samosa-kitchen": "#a9e8bd",
+  "charts": "#8cc8f8",
 }
 
 const repoName = (project: GitHubProject) => project.url.split("/").pop() ?? ""
@@ -43,6 +82,5 @@ export function getCover(project: GitHubProject) {
   return color ? { src: `${ART}/covers/${name}.webp`, color } : null
 }
 
-export function getFallbackIcon(project: GitHubProject) {
-  return repoName(project) === "arka" ? art.cloud : art.laptop
-}
+/** Shown for a repo until it gets a cover of its own. */
+export const fallbackIcon = art.laptop

@@ -89,20 +89,15 @@ body {
   font-family: "Fredoka", sans-serif;
 }
 
-/* ── Pastel yellow grid background ── */
-.mesh-bg {
-  background-color: #ffe566;
+/* ── Illustrated background ── */
+.scene-bg {
+  background: #ffdf8a url("/images/art/bg-desktop.webp") center bottom / cover no-repeat;
 }
 
-.mesh-grid-overlay {
-  background-image:
-    linear-gradient(rgba(230, 180, 0, 0.35) 2px, transparent 2px),
-    linear-gradient(90deg, rgba(230, 180, 0, 0.35) 2px, transparent 2px);
-  background-size: 72px 72px;
-}
-
-.mesh-shimmer {
-  display: none;
+@media (max-width: 767px), (orientation: portrait) {
+  .scene-bg {
+    background-image: url("/images/art/bg-mobile.webp");
+  }
 }
 
 /* ── Main glass shell ── */
@@ -550,73 +545,6 @@ body {
   }
 }
 
-.decor-star {
-  --star-shape: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
-  --star-depth-1: #6bb5e8;
-  --star-depth-2: #4aa3cf;
-  --star-depth-3: #358fbe;
-  --star-depth-4: #2a7aab;
-  position: relative;
-  width: 32px;
-  height: 32px;
-  clip-path: var(--star-shape);
-  background: linear-gradient(145deg, #ffffff 0%, #d4efff 22%, #89c2f0 52%, #5eb0e8 78%, #4aa3cf 100%);
-  filter:
-    drop-shadow(1px 1px 0 var(--star-depth-1))
-    drop-shadow(2px 2px 0 var(--star-depth-2))
-    drop-shadow(3px 3px 0 var(--star-depth-3))
-    drop-shadow(4px 5px 0 var(--star-depth-4))
-    drop-shadow(6px 9px 14px rgba(45, 52, 54, 0.22));
-  transform: rotate(-8deg);
-}
-
-.decor-star::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  clip-path: var(--star-shape);
-  background: linear-gradient(
-    125deg,
-    rgba(255, 255, 255, 0.85) 0%,
-    rgba(255, 255, 255, 0.2) 38%,
-    transparent 55%
-  );
-  pointer-events: none;
-}
-
-.decor-star::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  clip-path: var(--star-shape);
-  background: linear-gradient(
-    320deg,
-    transparent 45%,
-    rgba(45, 52, 54, 0.12) 72%,
-    rgba(45, 52, 54, 0.22) 100%
-  );
-  pointer-events: none;
-}
-
-.decor-star-green {
-  --star-depth-1: #a8e8b0;
-  --star-depth-2: #6bcb77;
-  --star-depth-3: #52b85f;
-  --star-depth-4: #3d9f4a;
-  background: linear-gradient(145deg, #ffffff 0%, #e5ffd8 22%, #caffbf 52%, #9ee8a8 78%, #6bcb77 100%);
-  transform: rotate(10deg);
-}
-
-.decor-moon {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #ffd93d, #ffb347);
-  box-shadow:
-    inset -6px -4px 8px rgba(230, 160, 0, 0.3),
-    3px 4px 0 rgba(255, 180, 50, 0.5);
-}
-
 .decor-bracket {
   font-family: "Courier New", monospace;
   font-weight: 700;
@@ -803,6 +731,7 @@ body {
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  grid-auto-rows: 1fr; /* every row as tall as the tallest, so all cards match */
   gap: 1rem;
 }
 
@@ -860,6 +789,10 @@ body {
 }
 
 .project-card__title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   font-family: "Fredoka", sans-serif;
   font-weight: 600;
   line-height: 1.2;
@@ -874,6 +807,10 @@ body {
 }
 
 .project-card__desc {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
   font-size: 0.8125rem;
   line-height: 1.45;
   color: #4a555b;
@@ -884,6 +821,8 @@ body {
 }
 
 .project-card__pills {
+  height: 1.4rem; /* one row; tags that don't fit wrap out of view */
+  overflow: hidden;
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem;

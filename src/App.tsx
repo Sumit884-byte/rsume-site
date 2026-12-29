@@ -8,7 +8,7 @@ import FloatingCodeBrackets from "./components/FloatingCodeBrackets"
 import AnimatedHeroTitle from "./components/AnimatedHeroTitle"
 import LaunchRocket from "./components/LaunchRocket"
 import ProjectsSection from "./components/ProjectsSection"
-import { art, getCover, getFallbackIcon } from "./config/art"
+import { art, fallbackIcon, getCover } from "./config/art"
 import "./App.css"
 
 const featuredSkills = [
@@ -38,22 +38,16 @@ function GlassCard({
   )
 }
 
-function MeshBackground() {
+function SceneBackground() {
   return (
-    <div className="fixed inset-0 z-0 mesh-bg" aria-hidden="true">
-      <div className="absolute inset-0 mesh-grid-overlay" />
-    </div>
+    <div className="fixed inset-0 z-0 scene-bg" aria-hidden="true" />
   )
 }
 
 function FloatingDecor() {
   const items = [
-    { type: "star", className: "top-[8%] left-[6%]", delay: 0 },
-    { type: "bracket", className: "top-[18%] right-[8%]", text: "</>", delay: 0.2 },
-    { type: "moon", className: "bottom-[22%] left-[4%]", delay: 0.4 },
-    { type: "star-green", className: "top-[42%] right-[4%]", delay: 0.1 },
-    { type: "bracket", className: "bottom-[12%] right-[10%]", text: "{ }", delay: 0.3 },
-    { type: "star", className: "top-[65%] left-[10%]", delay: 0.5 },
+    { className: "top-[18%] right-[8%]", text: "</>", delay: 0.2 },
+    { className: "bottom-[12%] right-[10%]", text: "{ }", delay: 0.3 },
   ]
 
   return (
@@ -66,10 +60,7 @@ function FloatingDecor() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.6 + item.delay, duration: 0.5 }}
         >
-          {item.type === "star" && <div className="decor-star" />}
-          {item.type === "star-green" && <div className="decor-star decor-star-green" />}
-          {item.type === "moon" && <div className="decor-moon" />}
-          {item.type === "bracket" && <span className="decor-bracket">{item.text}</span>}
+          <span className="decor-bracket">{item.text}</span>
         </motion.div>
       ))}
     </div>
@@ -99,7 +90,7 @@ function PhoneMockup({
     >
       <div className="phone-screen" style={{ backgroundColor: cover?.color ?? "#bde0fe" }}>
         <img
-          src={cover?.src ?? getFallbackIcon(project)}
+          src={cover?.src ?? fallbackIcon}
           alt=""
           className="phone-screen__art"
           width={502}
@@ -145,12 +136,12 @@ export default function App() {
     () => sortProjects(content.projects.filter((p) => !p.url.endsWith(`/${content.githubUsername}`))),
     [content.projects, content.githubUsername],
   )
-  const phoneProjects = projects.filter((p) => getCover(p)).slice(0, 2)
+  const phoneProjects = projects.filter((p) => p.url !== ARKA_REPO && getCover(p)).slice(0, 2)
   const linkedInUrl = `https://linkedin.com/in/${content.linkedinUsername}`
 
   return (
     <div className="min-h-screen relative text-[#2d3436] selection:bg-[#89c2f0] selection:text-[#2d3436]">
-      <MeshBackground />
+      <SceneBackground />
       <FloatingDecor />
 
       <div className="app-content relative z-10 min-h-screen flex items-center justify-center pointer-events-none">
@@ -321,7 +312,7 @@ export default function App() {
           />
 
           <motion.footer
-            className="text-center mt-6 text-sm font-semibold text-[#636e72]/80"
+            className="text-center mt-6 text-sm font-semibold text-[#2d3436]"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.9 }}

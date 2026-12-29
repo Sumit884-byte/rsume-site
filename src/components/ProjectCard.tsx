@@ -1,7 +1,7 @@
 import { Star } from "lucide-react"
 import { motion, type HTMLMotionProps } from "framer-motion"
 import type { GitHubProject } from "../types/content"
-import { getCover, getFallbackIcon } from "../config/art"
+import { fallbackIcon, getCover } from "../config/art"
 
 /** Written by the sync script for repos that have no description. */
 const PLACEHOLDER_DESCRIPTION = "Open-source project hosted on GitHub."
@@ -35,7 +35,7 @@ export default function ProjectCard({ project, index = 0, ...motionProps }: Proj
     >
       <div className="project-card__cover">
         <img
-          src={cover?.src ?? getFallbackIcon(project)}
+          src={cover?.src ?? fallbackIcon}
           alt=""
           loading="lazy"
           className={cover ? "project-card__cover-img" : "project-card__cover-icon"}
