@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T19:11:37.153Z",
+  "syncedAt": "2026-12-30T13:58:18.284Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
@@ -11,12 +11,12 @@
         "Built for NeuroQuest 2026."
       ],
       "tags": [
-        "JavaScript"
+        "Python"
       ],
       "url": "https://github.com/Sumit884-byte/first-witness",
       "liveUrl": "https://sumit884-byte.github.io/first-witness/",
       "stars": 0,
-      "updatedAt": "2026-12-29T17:51:11Z",
+      "updatedAt": "2026-12-29T20:26:20Z",
       "source": "github"
     },
     {
@@ -786,19 +786,6 @@
       "source": "github"
     },
     {
-      "title": "Stock Analyzer",
-      "description": [
-        "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
-      ],
-      "tags": [
-        "Python"
-      ],
-      "url": "https://github.com/Sumit884-byte/stock_analyzer",
-      "stars": 0,
-      "updatedAt": "2026-07-15T08:33:48Z",
-      "source": "github"
-    },
-    {
       "title": "Automations",
       "description": [
         "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
@@ -807,6 +794,19 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/automations",
+      "stars": 0,
+      "updatedAt": "2026-07-15T08:33:48Z",
+      "source": "github"
+    },
+    {
+      "title": "Stock Analyzer",
+      "description": [
+        "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/stock_analyzer",
       "stars": 0,
       "updatedAt": "2026-07-15T08:33:48Z",
       "source": "github"
