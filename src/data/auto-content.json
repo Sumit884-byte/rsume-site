@@ -1,9 +1,23 @@
 {
-  "syncedAt": "2026-12-30T13:58:18.284Z",
+  "syncedAt": "2026-12-31T14:13:47.029Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Closed Book 2026",
+      "description": [
+        "An archive of the code I committed in 2026.",
+        "Each function stays shut until you predict what it returns."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/closed-book-2026",
+      "stars": 0,
+      "updatedAt": "2026-12-31T04:04:39Z",
+      "source": "github"
+    },
     {
       "title": "First Witness",
       "description": [
@@ -786,19 +800,6 @@
       "source": "github"
     },
     {
-      "title": "Automations",
-      "description": [
-        "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
-      ],
-      "tags": [
-        "Python"
-      ],
-      "url": "https://github.com/Sumit884-byte/automations",
-      "stars": 0,
-      "updatedAt": "2026-07-15T08:33:48Z",
-      "source": "github"
-    },
-    {
       "title": "Stock Analyzer",
       "description": [
         "Machine learning models that predict NVIDIA stock direction and volatility from news sentiment and price trends."
@@ -807,6 +808,19 @@
         "Python"
       ],
       "url": "https://github.com/Sumit884-byte/stock_analyzer",
+      "stars": 0,
+      "updatedAt": "2026-07-15T08:33:48Z",
+      "source": "github"
+    },
+    {
+      "title": "Automations",
+      "description": [
+        "Python automation toolkit — recursive installers, PDF decryption, classifiers, notifications, and utility scripts."
+      ],
+      "tags": [
+        "Python"
+      ],
+      "url": "https://github.com/Sumit884-byte/automations",
       "stars": 0,
       "updatedAt": "2026-07-15T08:33:48Z",
       "source": "github"
