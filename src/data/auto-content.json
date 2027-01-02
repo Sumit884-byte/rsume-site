@@ -1,9 +1,27 @@
 {
-  "syncedAt": "2027-01-01T14:47:58.568Z",
+  "syncedAt": "2027-01-02T13:25:02.389Z",
   "githubUsername": "Sumit884-byte",
   "linkedinUsername": "sumit0rn",
   "profileImage": "/images/profile.jpg",
   "projects": [
+    {
+      "title": "Flirt Extreme",
+      "description": [
+        "Learn to speak fluent English and be good company: a scripted speaking game about describing people in specific ways."
+      ],
+      "tags": [
+        "HTML",
+        "english",
+        "game",
+        "language-learning",
+        "speech-recognition"
+      ],
+      "url": "https://github.com/Sumit884-byte/flirt-extreme",
+      "liveUrl": "https://flirt-extreme.vercel.app",
+      "stars": 0,
+      "updatedAt": "2027-01-02T13:00:11Z",
+      "source": "github"
+    },
     {
       "title": "Closed Book 2026",
       "description": [
